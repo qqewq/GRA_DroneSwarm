@@ -1,0 +1,9 @@
+mode: chaotic
+attractor_type: strange_attractor
+lorenz_params:
+  sigma: 10
+  beta: 2.667
+  rho: 28
+num_drones: 10
+learning_rate: 0.05
+foam_threshold: 0.01

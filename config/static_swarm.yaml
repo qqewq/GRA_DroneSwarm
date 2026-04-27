@@ -1,0 +1,6 @@
+mode: static
+attractor_type: fixed_point
+goal_vector: [1.0, 0.0, 0.0, 0.0, 0.0]   # цель позиционирования
+num_drones: 10
+learning_rate: 0.05
+foam_threshold: 0.01

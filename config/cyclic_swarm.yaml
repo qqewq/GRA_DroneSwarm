@@ -1,0 +1,10 @@
+mode: cyclic
+attractor_type: limit_cycle
+goal_cycle:
+  - [1.0, 0.0, 0.0, 0.0, 0.0]
+  - [0.0, 1.0, 0.0, 0.0, 0.0]
+  - [0.0, 0.0, 1.0, 0.0, 0.0]
+period: 20
+num_drones: 10
+learning_rate: 0.05
+foam_threshold: 0.01

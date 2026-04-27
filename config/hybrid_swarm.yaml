@@ -1,0 +1,18 @@
+mode: hybrid
+levels:
+  - level: 0
+    type: static
+    goal: [0.5, 0.5, 0, 0, 0]
+  - level: 1
+    type: cyclic
+    cycle_goal: [1, 0, 0, 0.2, 0.2]
+    period: 20
+  - level: 2
+    type: chaotic
+    strange_attractor_params:
+      lorenz_sigma: 10
+      lorenz_beta: 2.667
+      lorenz_rho: 28
+num_drones: 50
+lifetime_reward_weight: 0.2
+foam_penalty_weight: 0.3
