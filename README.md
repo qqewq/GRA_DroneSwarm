@@ -1,3 +1,5 @@
+https://orcid.org/my-orcid?orcid=0009-0004-1872-1153
+https://doi.org/10.5281/zenodo.19808299
 # GRA DroneSwarm:  рой дронов на архитектуре GRA-обнулёнки
 
 Проект реализует **GRA (Geometric Recursive Analytics) обнулёнку** для управления роем дронов в многоуровневом мультиверсе.  
